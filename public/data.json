@@ -1,4 +1,75 @@
 {
-  "generated_at": "2026-11-28T15:26:23.045429+00:00",
-  "items": []
+  "generated_at": "2026-11-29T15:28:16.408677+00:00",
+  "items": [
+    {
+      "title": "Google DeepMind chief: recent leap in AI capabilities is from self-improvement",
+      "summary": "Article URL: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1 Comments URL: https://news.ycombinator.com/item?id=50688743 Points: 1 # Comments: 0",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "image": "",
+      "date": "2026-11-29T15:19:14+00:00"
+    },
+    {
+      "title": "AI bots wreak havoc with UK restaurant bookings",
+      "summary": "Article URL: https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse Comments URL: https://news.ycombinator.com/item?id=50688710 Points: 2 # Comments: 0",
+      "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+      "image": "",
+      "date": "2026-11-29T15:15:23+00:00"
+    },
+    {
+      "title": "Ask HN: Tips/suggestions to build a software/AI \"Personal Assistant\"?",
+      "summary": "Playing with AI for a while, it might be time for me to get on a serious project. One of my needs would be to have a personal assistant, so I think I will try to build one myself, using only AI. Any tips? Anyone has done this already, and can share the experience? Comments URL: https://news.ycombinator.com/item?id=50688688 Points: 1 # Comments: 1",
+      "url": "https://news.ycombinator.com/item?id=50688688",
+      "image": "",
+      "date": "2026-11-29T15:13:25+00:00"
+    },
+    {
+      "title": "Mediocre AI or Sampling Error?",
+      "summary": "Article URL: https://age-of-product.com/mediocre-ai/ Comments URL: https://news.ycombinator.com/item?id=50688678 Points: 1 # Comments: 0",
+      "url": "https://age-of-product.com/mediocre-ai/",
+      "image": "",
+      "date": "2026-11-29T15:12:37+00:00"
+    },
+    {
+      "title": "How much should you let AI code for you in 2026?",
+      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50688388 Points: 2 # Comments: 0",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "image": "",
+      "date": "2026-11-29T14:46:54+00:00"
+    },
+    {
+      "title": "Understanding and Building an AI Agent",
+      "summary": "Article URL: https://vinithavn.substack.com/p/understanding-and-building-an-ai Comments URL: https://news.ycombinator.com/item?id=50688308 Points: 2 # Comments: 0",
+      "url": "https://vinithavn.substack.com/p/understanding-and-building-an-ai",
+      "image": "https://substackcdn.com/image/fetch/$s_!Lmyf!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd10b7c5b-4c1f-4527-ae0b-5854076be484_1672x941.png",
+      "date": "2026-11-29T14:36:43+00:00"
+    },
+    {
+      "title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
+      "summary": "Article URL: https://arachnode-gateway.onrender.com/challenge Comments URL: https://news.ycombinator.com/item?id=50687990 Points: 1 # Comments: 0",
+      "url": "https://arachnode-gateway.onrender.com/challenge",
+      "image": "",
+      "date": "2026-11-29T14:03:27+00:00"
+    },
+    {
+      "title": "$6.6B Data Center Loan Stalls in Malaysia as Banks Review Chinese AI Tenants",
+      "summary": "Article URL: https://asiaai.fyi/bridge-data-centres-delays-loan-us-ai-curbs/ Comments URL: https://news.ycombinator.com/item?id=50687848 Points: 2 # Comments: 0",
+      "url": "https://asiaai.fyi/bridge-data-centres-delays-loan-us-ai-curbs/",
+      "image": "https://asiaai.fyi/wp-content/uploads/2026/08/AsiaAIBackground.jpg",
+      "date": "2026-11-29T13:46:37+00:00"
+    },
+    {
+      "title": "Thoughts on AI-Driven Development",
+      "summary": "Article URL: https://sharatnair.com/posts/ai-driven-development/ Comments URL: https://news.ycombinator.com/item?id=50687706 Points: 1 # Comments: 0",
+      "url": "https://sharatnair.com/posts/ai-driven-development/",
+      "image": "",
+      "date": "2026-11-29T13:27:10+00:00"
+    },
+    {
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "Article URL: https://www.bbc.com/news/articles/c9m2jz4vnmreo Comments URL: https://news.ycombinator.com/item?id=50687400 Points: 2 # Comments: 0",
+      "url": "https://www.bbc.com/news/articles/c9m2jz4vnmreo",
+      "image": "https://ichef.bbci.co.uk/news/1024/branded_news/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg",
+      "date": "2026-11-29T12:42:50+00:00"
+    }
+  ]
 }
