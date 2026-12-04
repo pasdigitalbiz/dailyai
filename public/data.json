@@ -1,4 +1,96 @@
 {
-  "generated_at": "2026-12-03T07:03:15.664482+00:00",
-  "items": []
+  "generated_at": "2026-12-04T14:43:23.829689+00:00",
+  "items": [
+    {
+      "title": "I Asked an RSA Inventor If AI Could Break His Encryption [video]",
+      "summary": "Article URL: https://www.youtube.com/watch?v=F_amnD9Hw80 Comments URL: https://news.ycombinator.com/item?id=50761196 Points: 1 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=F_amnD9Hw80",
+      "image": "",
+      "date": "2026-12-04T14:22:48+00:00"
+    },
+    {
+      "title": "A US-China Net Assessment in AI Compute",
+      "summary": "Article URL: https://techstatecraft.org/compute/ Comments URL: https://news.ycombinator.com/item?id=50760981 Points: 1 # Comments: 0",
+      "url": "https://techstatecraft.org/compute/",
+      "image": "",
+      "date": "2026-12-04T14:08:52+00:00"
+    },
+    {
+      "title": "We scanned 47 AI coding companies; 1 in 5 ships a retired AI model",
+      "summary": "Article URL: https://www.qurren.com/reports/ai-companies-ship-retired-models Comments URL: https://news.ycombinator.com/item?id=50760937 Points: 1 # Comments: 0",
+      "url": "https://www.qurren.com/reports/ai-companies-ship-retired-models",
+      "image": "https://www.qurren.com/og-report-retired-models.png",
+      "date": "2026-12-04T14:05:46+00:00"
+    },
+    {
+      "title": "Tokens to root cause: AI agent costs on Grafana LGTM, ClickHouse and Parseable",
+      "summary": "Article URL: https://www.parseable.com/blog/total-tokens-to-root-cause Comments URL: https://news.ycombinator.com/item?id=50760868 Points: 2 # Comments: 1",
+      "url": "https://www.parseable.com/blog/total-tokens-to-root-cause",
+      "image": "https://www.parseable.com/blogs/static/ttrc/blog-banner-paper.webp",
+      "date": "2026-12-04T14:01:54+00:00"
+    },
+    {
+      "title": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206 Comments URL: https://news.ycombinator.com/item?id=50760743 Points: 1 # Comments: 0",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "image": "https://image.theregister.com/5261295.jpg?imageId=5261295&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "date": "2026-12-04T13:53:29+00:00"
+    },
+    {
+      "title": "Edit Multiple Areas of an Image in a Single AI Generation [video]",
+      "summary": "Article URL: https://www.youtube.com/shorts/Z2C2aLIj52A Comments URL: https://news.ycombinator.com/item?id=50760623 Points: 2 # Comments: 0",
+      "url": "https://www.youtube.com/shorts/Z2C2aLIj52A",
+      "image": "https://i.ytimg.com/vi/Z2C2aLIj52A/sardefault.jpg?sqp=-oaymwEkCJUDENAFSFqQAgHyq4qpAxMIARUAAAAAJQAAyEI9AICiQ3gB&rs=AOn4CLDVq4Npu0hd0ehPqbwF5Gp-2L3jbA",
+      "date": "2026-12-04T13:44:34+00:00"
+    },
+    {
+      "title": "Nvidia Acknowledges AI Chip Smuggling into China in Senate",
+      "summary": "Article URL: https://asiaai.fyi/nvidia-acknowledges-ai-chip-smuggling-china/ Comments URL: https://news.ycombinator.com/item?id=50760611 Points: 3 # Comments: 0",
+      "url": "https://asiaai.fyi/nvidia-acknowledges-ai-chip-smuggling-china/",
+      "image": "https://asiaai.fyi/wp-content/uploads/2026/08/AsiaAIBackground.jpg",
+      "date": "2026-12-04T13:43:55+00:00"
+    },
+    {
+      "title": "AI points researchers to novel coronaviruses in museum's frozen bats",
+      "summary": "Article URL: https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats Comments URL: https://news.ycombinator.com/item?id=50760523 Points: 2 # Comments: 0",
+      "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
+      "image": "https://www.cam.ac.ukRhinolophus denti",
+      "date": "2026-12-04T13:35:59+00:00"
+    },
+    {
+      "title": "#14 Rob May: AI Mental Models, Inference Economics, Jevan's Paradox",
+      "summary": "Article URL: https://www.youtube.com/watch?v=wnTPrD2C9u8 Comments URL: https://news.ycombinator.com/item?id=50760350 Points: 1 # Comments: 0",
+      "url": "https://www.youtube.com/watch?v=wnTPrD2C9u8",
+      "image": "",
+      "date": "2026-12-04T13:19:16+00:00"
+    },
+    {
+      "title": "Show HN: Everglow – a private AI journal for iPhone that cites your own entries",
+      "summary": "I built Everglow, an iphone and ipad journal where you can write entries, chat with companion, and ask questions across everything you wrote. The reason why I built it was as I'm growing older, I felt like my memory is getting worse and worse, so I need a journal app to help me remember what happens in my daily life. I tried lots of journal apps out there and always felt like there's something missing. I'm an engineer myself and I can build my own app that fits what I, and how I felt others as well, need. The journal stays on your device, there's no account, icloud sync is optional, and you can export your journal anytime. The AI runs on-device, BYOT, or LLM service hosted by me. It has free quotas for you to try it. I'd love feedbacks! Comments URL: https://news.ycombinator.com/item?id=50760218 Points: 4 # Comments: 2",
+      "url": "https://apps.apple.com/us/app/everglow-ai-journal-diary/id6775044981",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/d3/4f/7fd34f86-8c99-f146-0de6-bee74b65f501/Placeholder.mill/1200x630wa.jpg",
+      "date": "2026-12-04T13:06:58+00:00"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "summary": "Article URL: https://www.bbc.co.uk/news/articles/cq4gnw481y3mo Comments URL: https://news.ycombinator.com/item?id=50760107 Points: 4 # Comments: 2",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg",
+      "date": "2026-12-04T12:55:46+00:00"
+    },
+    {
+      "title": "Ask HN: What non-AI products are you working on?",
+      "summary": "Many products don't need AI feature at all. Comments URL: https://news.ycombinator.com/item?id=50760079 Points: 47 # Comments: 67",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "image": "",
+      "date": "2026-12-04T12:52:27+00:00"
+    },
+    {
+      "title": "AWS research: AI systems are the fastest-growing target for threat actors",
+      "summary": "Article URL: https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence Comments URL: https://news.ycombinator.com/item?id=50760065 Points: 3 # Comments: 0",
+      "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+      "image": "https://assets.aboutamazon.com/dims4/default/10561bf/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Ff4%2F32%2F37b477094b2d93b622b6ac3c7414%2Fmadpot-hero-amazon-news.png",
+      "date": "2026-12-04T12:50:25+00:00"
+    }
+  ]
 }
