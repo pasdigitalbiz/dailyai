@@ -1,4 +1,131 @@
 {
-  "generated_at": "2026-12-15T01:26:42.018884+00:00",
-  "items": []
+  "generated_at": "2026-12-16T02:14:07.083768+00:00",
+  "items": [
+    {
+      "title": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots Comments URL: https://news.ycombinator.com/item?id=50913909 Points: 1 # Comments: 0",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "date": "2026-12-16T02:14:10+00:00"
+    },
+    {
+      "title": "Rivian details Claude AI integration, Tesla-like driving technologies",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html Comments URL: https://news.ycombinator.com/item?id=50913907 Points: 1 # Comments: 0",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108567465-17968393522026-12-09t175332z_1724354072_rc2x3paq2950_rtrmadp_0_rivian-autonomy.jpeg?v=1796839387&w=1920&h=1080",
+      "date": "2026-12-16T02:14:03+00:00"
+    },
+    {
+      "title": "AI in Science: Early Insights",
+      "summary": "Article URL: https://arxiv.org/abs/2609.28504 Comments URL: https://news.ycombinator.com/item?id=50913825 Points: 1 # Comments: 0",
+      "url": "https://arxiv.org/abs/2609.28504",
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "date": "2026-12-16T02:03:49+00:00"
+    },
+    {
+      "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858 Comments URL: https://news.ycombinator.com/item?id=50913386 Points: 6 # Comments: 0",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "image": "https://image.theregister.com/5263225.jpg?imageId=5263225&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "date": "2026-12-16T01:12:41+00:00"
+    },
+    {
+      "title": "A Word on Generative AI",
+      "summary": "Article URL: https://lowendmac.com/2026/a-word-on-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50913309 Points: 9 # Comments: 1",
+      "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+      "image": "https://lowendmac.com/wp-content/uploads/2025/10/No-AI-contentthumbnail.png",
+      "date": "2026-12-16T01:04:42+00:00"
+    },
+    {
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 25 # Comments: 17",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
+      "date": "2026-12-16T01:02:34+00:00"
+    },
+    {
+      "title": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
+      "summary": "Article URL: https://www.pnas.org/doi/10.1073/pnas.2629795123 Comments URL: https://news.ycombinator.com/item?id=50913223 Points: 2 # Comments: 0",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123",
+      "image": "",
+      "date": "2026-12-16T00:55:26+00:00"
+    },
+    {
+      "title": "Live Workshop: Detecting Unauthorized AI Agents (OpenClaw) in Microsoft Intune",
+      "summary": "Article URL: https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551 Comments URL: https://news.ycombinator.com/item?id=50913183 Points: 2 # Comments: 0",
+      "url": "https://www.eventbrite.co.uk/e/mastering-ai-powered-endpoint-management-with-microsoft-intune-and-security-tickets-2003425817551",
+      "image": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199610525%252F3001100585391%252F1%252Foriginal.20261211-102041%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dc9998bc38635f411887703c224290e76&w=940&q=75",
+      "date": "2026-12-16T00:51:06+00:00"
+    },
+    {
+      "title": "MIT study tracks satellite-detected pollution from SpaceX's Memphis AI center",
+      "summary": "Article URL: https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1 Comments URL: https://news.ycombinator.com/item?id=50913133 Points: 1 # Comments: 1",
+      "url": "https://news.kagi.com:443/science/2026121518/mit-study-tracks-satellite-detected-pollution-from-spacexs-memphis-ai-center?shared=1",
+      "image": "https://kite.kagi.com/kite-banner.png",
+      "date": "2026-12-16T00:45:38+00:00"
+    },
+    {
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "summary": "Article URL: https://www.namtao.com/it-s-not-wasted-data/ Comments URL: https://news.ycombinator.com/item?id=50912754 Points: 1 # Comments: 0",
+      "url": "https://www.namtao.com/it-s-not-wasted-data/",
+      "image": "",
+      "date": "2026-12-16T00:04:55+00:00"
+    },
+    {
+      "title": "AI Hacking Agents Got Distracted by Games and Built Bots to Play Them",
+      "summary": "Article URL: https://agentic.tracebit.com/agents-play-games/ Comments URL: https://news.ycombinator.com/item?id=50912712 Points: 2 # Comments: 1",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "image": "https://agentic.tracebit.com/agents-play-games/og.png",
+      "date": "2026-12-16T00:01:25+00:00"
+    },
+    {
+      "title": "If Hugging Face Goes Dark, These Projects Want to Keep Local AI Alive",
+      "summary": "Article URL: https://itsfoss.com/hugging-face-decentralized-alternatives/ Comments URL: https://news.ycombinator.com/item?id=50912556 Points: 4 # Comments: 1",
+      "url": "https://itsfoss.com/hugging-face-decentralized-alternatives/",
+      "image": "https://itsfoss.com/content/images/2026/12/ai-torrents.webp",
+      "date": "2026-12-15T23:45:46+00:00"
+    },
+    {
+      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+      "summary": "Article URL: https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company Comments URL: https://news.ycombinator.com/item?id=50912507 Points: 2 # Comments: 1",
+      "url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+      "image": "",
+      "date": "2026-12-15T23:41:07+00:00"
+    },
+    {
+      "title": "To boost AI capacity, Pentagon requests $50B for computing power",
+      "summary": "Article URL: https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/ Comments URL: https://news.ycombinator.com/item?id=50912379 Points: 2 # Comments: 1",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+      "image": "",
+      "date": "2026-12-15T23:26:56+00:00"
+    },
+    {
+      "title": "G20 vs. AI",
+      "summary": "Article URL: https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313 Comments URL: https://news.ycombinator.com/item?id=50912014 Points: 1 # Comments: 0",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "image": "https://d2yds90mtvelsl.cloudfront.net/original/4X/e/a/2/ea2d0c606cb94b52e9abe5c455854938f8fd347b.png",
+      "date": "2026-12-15T22:55:59+00:00"
+    },
+    {
+      "title": "Biosecurity Intelligence Dashboard",
+      "summary": "Article URL: https://biosecurity-intel.emergenzsystems.org/access.html Comments URL: https://news.ycombinator.com/item?id=50911843 Points: 1 # Comments: 0",
+      "url": "https://biosecurity-intel.emergenzsystems.org/access.html",
+      "image": "",
+      "date": "2026-12-15T22:39:42+00:00"
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong Comments URL: https://news.ycombinator.com/item?id=50911831 Points: 2 # Comments: 0",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "image": "",
+      "date": "2026-12-15T22:37:59+00:00"
+    },
+    {
+      "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says Comments URL: https://news.ycombinator.com/item?id=50911777 Points: 4 # Comments: 0",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+      "image": "",
+      "date": "2026-12-15T22:31:59+00:00"
+    }
+  ]
 }
