@@ -1,4 +1,89 @@
 {
-  "generated_at": "2026-12-21T15:00:23.552560+00:00",
-  "items": []
+  "generated_at": "2026-12-22T13:53:39.412399+00:00",
+  "items": [
+    {
+      "title": "Show HN: ShipCheck by WestLabs – an AI first-time user for your web app",
+      "summary": "Article URL: https://go.withwest.net/shipcheck/ Comments URL: https://news.ycombinator.com/item?id=51006641 Points: 1 # Comments: 0",
+      "url": "https://go.withwest.net/shipcheck/",
+      "image": "",
+      "date": "2026-12-22T13:50:24+00:00"
+    },
+    {
+      "title": "Quoting Artificial Analysis",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/artificial-analysis/ Comments URL: https://news.ycombinator.com/item?id=51006591 Points: 1 # Comments: 0",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "image": "",
+      "date": "2026-12-22T13:46:49+00:00"
+    },
+    {
+      "title": "Congressperson Warns of Possible 'AI 9/11' and Pushes Urgent Congresional Action",
+      "summary": "Article URL: https://particle.news/story/slotkin-warns-of-possible-ai-911-and-pushes-urgent-congressional-action Comments URL: https://news.ycombinator.com/item?id=51006580 Points: 1 # Comments: 1",
+      "url": "https://particle.news/story/slotkin-warns-of-possible-ai-911-and-pushes-urgent-congressional-action",
+      "image": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/213085640/4772c97880cf5938a98e682e84381b4a06878808a092a6663b188db350471994",
+      "date": "2026-12-22T13:45:41+00:00"
+    },
+    {
+      "title": "Facing AI fears, Trump task force says it will enforce laws to protect Americans",
+      "summary": "Article URL: https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c Comments URL: https://news.ycombinator.com/item?id=51006541 Points: 1 # Comments: 0",
+      "url": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c",
+      "image": "",
+      "date": "2026-12-22T13:42:34+00:00"
+    },
+    {
+      "title": "AI told me to let a stranger into my home while my children slept",
+      "summary": "Article URL: https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home/ Comments URL: https://news.ycombinator.com/item?id=51006226 Points: 5 # Comments: 1",
+      "url": "https://hyperfence.io/blog/ai-told-me-to-let-a-stranger-into-my-home/",
+      "image": "https://hyperfence.io/images/blog/ai-told-me-to-let-a-stranger-into-my-home.jpg",
+      "date": "2026-12-22T13:19:16+00:00"
+    },
+    {
+      "title": "All I want for Christmas is for AI to stop using 'quiet' and 'quietly'",
+      "summary": "I feel AI has ruined them for me. They are perfectly good words, don't get me wrong. I don't understand why AI has fixated on them, especially when many times it really means silent/silently. Now, quiet/quietly have now become an easy way to spot AI-generated slop text (there are others too, of course, \"shape\" is one I'm noticing a lot). What's worse, at least for me, is that any time that I hear a human use quiet/quietly, I now wonder: is that an effect of AI? Is our own way of talking changing because of how much AI slop we are exposed to? I hope not ... Anyone noticing other words like these? Comments URL: https://news.ycombinator.com/item?id=51006145 Points: 1 # Comments: 2",
+      "url": "https://news.ycombinator.com/item?id=51006145",
+      "image": "",
+      "date": "2026-12-22T13:12:54+00:00"
+    },
+    {
+      "title": "Ask HN: Re: AI/LLMs. Is the poor getting poorer?",
+      "summary": "If you don't have access to a capable LLM or performant GPU hardware, are you toast? Is the rich getting richer by building more capable businesses and/or finding new ways to quickly increase their wealth? Is the gap widening further? Comments URL: https://news.ycombinator.com/item?id=51005827 Points: 1 # Comments: 0",
+      "url": "https://news.ycombinator.com/item?id=51005827",
+      "image": "",
+      "date": "2026-12-22T12:43:06+00:00"
+    },
+    {
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "summary": "Article URL: https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=51005768 Points: 2 # Comments: 1",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "image": "",
+      "date": "2026-12-22T12:36:25+00:00"
+    },
+    {
+      "title": "Denis Villeneuve Used \"No AI\" but Says \"I Don't Judge Filmmakers\" Who Do",
+      "summary": "Article URL: https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/ Comments URL: https://news.ycombinator.com/item?id=51005493 Points: 3 # Comments: 1",
+      "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg?w=1024",
+      "date": "2026-12-22T12:07:25+00:00"
+    },
+    {
+      "title": "AI in programming languages theory: a position paper [pdf]",
+      "summary": "Article URL: https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf Comments URL: https://news.ycombinator.com/item?id=51005453 Points: 1 # Comments: 0",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "image": "",
+      "date": "2026-12-22T12:04:27+00:00"
+    },
+    {
+      "title": "Do I not want AI companies training on my content?",
+      "summary": "Article URL: https://www.jvt.me/posts/2026/12/22/ai-training/ Comments URL: https://news.ycombinator.com/item?id=51005110 Points: 1 # Comments: 2",
+      "url": "https://www.jvt.me/posts/2026/12/22/ai-training/",
+      "image": "https://www.jvt.me/img/profile.jpg",
+      "date": "2026-12-22T11:30:55+00:00"
+    },
+    {
+      "title": "Frontier forecasting intelligence at the Pareto front",
+      "summary": "Article URL: https://software-competence-center-hagenberg.github.io/PCFM/ Comments URL: https://news.ycombinator.com/item?id=51005079 Points: 1 # Comments: 0",
+      "url": "https://software-competence-center-hagenberg.github.io/PCFM/",
+      "image": "https://software-competence-center-hagenberg.github.io/PCFM/og.png",
+      "date": "2026-12-22T11:27:34+00:00"
+    }
+  ]
 }
