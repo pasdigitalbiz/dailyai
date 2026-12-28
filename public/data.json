@@ -1,4 +1,117 @@
 {
-  "generated_at": "2026-12-27T13:04:55.709147+00:00",
-  "items": []
+  "generated_at": "2026-12-28T16:27:20.266256+00:00",
+  "items": [
+    {
+      "title": "The AI-pilled are freaking out abt recursive self-improvement, but you shouldn't",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844 Comments URL: https://news.ycombinator.com/item?id=51089916 Points: 1 # Comments: 0",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "image": "https://image.theregister.com/5317857.jpg?imageId=5317857&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "date": "2026-12-28T16:25:48+00:00"
+    },
+    {
+      "title": "Aptiv's Model Runner Controller: A Unified Software Layer for Automotive Edge AI",
+      "summary": "Article URL: https://www.aptiv.com/en/insights/article/a-unified-software-layer-for-automotive-edge-ai Comments URL: https://news.ycombinator.com/item?id=51089403 Points: 3 # Comments: 0",
+      "url": "https://www.aptiv.com/en/insights/article/a-unified-software-layer-for-automotive-edge-ai",
+      "image": "https://www.aptiv.com/images/default-source/insights/2026_aptiv_web_mrc-middlewarearticle_opengraph_1200x627_v2.webp?sfvrsn=c3a62f36_1",
+      "date": "2026-12-28T15:50:15+00:00"
+    },
+    {
+      "title": "Attacker Stole Oh-My-Pi's AI Bot Key, Then Planted Rules the Bot Followed",
+      "summary": "Article URL: https://safedep.io/blog/oh-my-pi-roboomp-memory Comments URL: https://news.ycombinator.com/item?id=51089394 Points: 2 # Comments: 0",
+      "url": "https://safedep.io/blog/oh-my-pi-roboomp-memory",
+      "image": "https://safedep.io/_next/static/immutable/media/oh-my-pi-roboomp-memory-banner.0obzaffmo325a.png",
+      "date": "2026-12-28T15:49:44+00:00"
+    },
+    {
+      "title": "Socratic AI Training for Epistemic Integrity (May 2026)",
+      "summary": "Article URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6376220 Comments URL: https://news.ycombinator.com/item?id=51089147 Points: 1 # Comments: 0",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6376220",
+      "image": "",
+      "date": "2026-12-28T15:33:29+00:00"
+    },
+    {
+      "title": "Ask HN: What are your low/no AI side projects?",
+      "summary": "I use a lot of AI in my work, sure. But I also like to have a project that's low or no AI just for funsies. Usually these are more challenging coding projects, not some throwaway webapp. Just curious if you have a project you like working on in your spare time? Maybe you use AI as a kind of smart IDE refactor, code search, or as a reference, but you type out 99% of the code yourself. Curious if you have a side project like this? Comments URL: https://news.ycombinator.com/item?id=51089024 Points: 6 # Comments: 1",
+      "url": "https://news.ycombinator.com/item?id=51089024",
+      "image": "",
+      "date": "2026-12-28T15:25:15+00:00"
+    },
+    {
+      "title": "Show HN: LanzAudio – Free AI-narrated history, classics and sleep stories",
+      "summary": "Article URL: https://lanzaudio.app/library Comments URL: https://news.ycombinator.com/item?id=51088907 Points: 2 # Comments: 0",
+      "url": "https://lanzaudio.app/library",
+      "image": "https://lanzaudio.app/lanzaudio-og-v2.png",
+      "date": "2026-12-28T15:17:39+00:00"
+    },
+    {
+      "title": "Hollywood inches toward acceptance of AI",
+      "summary": "Article URL: https://techxplore.com/news/2026-12-hollywood-inches-ai.html Comments URL: https://news.ycombinator.com/item?id=51088593 Points: 1 # Comments: 0",
+      "url": "https://techxplore.com/news/2026-12-hollywood-inches-ai.html",
+      "image": "",
+      "date": "2026-12-28T14:58:20+00:00"
+    },
+    {
+      "title": "The Myth of the AI Miracle",
+      "summary": "Article URL: https://time.com/article/2026/12/21/the-myth-of-the-ai-miracle/ Comments URL: https://news.ycombinator.com/item?id=51088458 Points: 2 # Comments: 0",
+      "url": "https://time.com/article/2026/12/21/the-myth-of-the-ai-miracle/",
+      "image": "",
+      "date": "2026-12-28T14:51:36+00:00"
+    },
+    {
+      "title": "Across 210k+ startups, .ai beats .com in all 5 cohort years; 72.2% of .xyz die",
+      "summary": "Article URL: https://killrate.wiki/reports/tld-choice-startup-survival-2026 Comments URL: https://news.ycombinator.com/item?id=51088409 Points: 1 # Comments: 0",
+      "url": "https://killrate.wiki/reports/tld-choice-startup-survival-2026",
+      "image": "https://killrate.wiki/api/og/reports/tld-choice-startup-survival-2026",
+      "date": "2026-12-28T14:48:39+00:00"
+    },
+    {
+      "title": "Ask HN: Which metaphysical world-view underlies your beliefs about AI?",
+      "summary": "There are many schools of thought about how life is changing, should change, and will change because of AI e.g: - It will lead to exponential growth towards a technological singularity - It poses an existential threat to humanity - It is leading or will lead to societal disruption - It is just another tool - It is or will be nothing-burger - e.t.c. I disagree with some and agree with some. I believe my agreement/disagreement is based on my metaphysical world-view (how I think the world works at a fundamental level). For example, I don't believe it will lead to technological singularity or be an existential threat to humanity, and I wrote a post (which links to 2 other longer posts) to try and explain what that belief is based on (https://thuo.org/apocalypticism.html). I think others who agree or disagree with the contemporary schools of thought about AI also have explicit or implicit metaphysical world-views from which their beliefs derive. So, I'm interested in what people believe about AI and which metaphysical world-views underlie those beliefs. I hope by asking this I can induce people to make explicit the implicit assumptions in their metaphysical world-views that have led them to their beliefs. And eventually I think more constructive discussion can happen at that level. Comments URL: https://news.ycombinator.com/item?id=51088022 Points: 2 # Comments: 1",
+      "url": "https://news.ycombinator.com/item?id=51088022",
+      "image": "",
+      "date": "2026-12-28T14:24:29+00:00"
+    },
+    {
+      "title": "Show HN: I Built an AI Editor That Finds the Hook Inside Your Own Reel",
+      "summary": "Article URL: https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook Comments URL: https://news.ycombinator.com/item?id=51087994 Points: 2 # Comments: 0",
+      "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
+      "image": "https://adwait.me/images/meta/mindmatrix-og.jpg",
+      "date": "2026-12-28T14:22:37+00:00"
+    },
+    {
+      "title": "The AI Bubble Needs a Monopoly",
+      "summary": "Article URL: https://michael-hudson.com/2026/12/the-ai-bubble-needs-a-monopoly/ Comments URL: https://news.ycombinator.com/item?id=51087947 Points: 2 # Comments: 0",
+      "url": "https://michael-hudson.com/2026/12/the-ai-bubble-needs-a-monopoly/",
+      "image": "https://michael-hudson.com/wp-content/uploads/2026/12/george-karamitsos-C0vTsSQ6S3E-unsplash-scaled.jpg",
+      "date": "2026-12-28T14:18:37+00:00"
+    },
+    {
+      "title": "I Am Leaving AI's Walled Gardens",
+      "summary": "Article URL: https://nicolamanzini.com/leaving-ais-walled-gardens/ Comments URL: https://news.ycombinator.com/item?id=51087840 Points: 1 # Comments: 0",
+      "url": "https://nicolamanzini.com/leaving-ais-walled-gardens/",
+      "image": "https://nicolamanzini.com/images/writing/leaving-ais-walled-gardens-og.jpg",
+      "date": "2026-12-28T14:10:55+00:00"
+    },
+    {
+      "title": "Who does your AI serve?",
+      "summary": "Article URL: https://ideas.imbue.com/p/who-does-your-ai-serve Comments URL: https://news.ycombinator.com/item?id=51087772 Points: 2 # Comments: 0",
+      "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
+      "image": "https://substackcdn.com/image/fetch/$s_!gJ1v!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b47e147-cedc-486e-a98f-a41b6e081192_1500x1400.png",
+      "date": "2026-12-28T14:06:41+00:00"
+    },
+    {
+      "title": "Sandboxes: A core primitive to build secure AI agents",
+      "summary": "Article URL: https://infisical.com/blog/agent-sandbox Comments URL: https://news.ycombinator.com/item?id=51087687 Points: 2 # Comments: 0",
+      "url": "https://infisical.com/blog/agent-sandbox",
+      "image": "https://images.ctfassets.net/rzezkvk1rm65/5u2kEwv9pLoSIvWLImPcXP/9397fd806e4714d974448a4bf164f6cd/agent-sandbox-cover.png",
+      "date": "2026-12-28T13:59:25+00:00"
+    },
+    {
+      "title": "Amazon AI healthcare assistant duped into exposing potential vulnerabilities",
+      "summary": "Article URL: https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b Comments URL: https://news.ycombinator.com/item?id=51087393 Points: 3 # Comments: 2",
+      "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b",
+      "image": "",
+      "date": "2026-12-28T13:39:04+00:00"
+    }
+  ]
 }
