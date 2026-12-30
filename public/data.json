@@ -1,4 +1,82 @@
 {
-  "generated_at": "2026-12-29T14:55:37.705798+00:00",
-  "items": []
+  "generated_at": "2026-12-30T14:11:23.855844+00:00",
+  "items": [
+    {
+      "title": "AI in Software Development: My Take on 2026",
+      "summary": "Article URL: https://bcat.eu/blog/ai-in-software-development-2026/ Comments URL: https://news.ycombinator.com/item?id=51118858 Points: 2 # Comments: 0",
+      "url": "https://bcat.eu/blog/ai-in-software-development-2026/",
+      "image": "https://bcat.eu/og-en.png",
+      "date": "2026-12-30T13:49:12+00:00"
+    },
+    {
+      "title": "Show HN: FalconAI – Intent-Driven AI Media Discovery for Android and Android TV",
+      "summary": "Article URL: https://play.google.com/store/apps/details?id=com.falconai.tv&hl=en_US Comments URL: https://news.ycombinator.com/item?id=51118791 Points: 1 # Comments: 0",
+      "url": "https://play.google.com/store/apps/details?id=com.falconai.tv&hl=en_US",
+      "image": "https://play-lh.googleusercontent.com/n1lfZ-D0puzRmaR48ls0bJtm_bGbMQcrhLCp9vvCwoDrMUAV4zOuRN2AX-kz7SDr-b5clERRZfe-wskNNQMltQ=s0-br30",
+      "date": "2026-12-30T13:42:35+00:00"
+    },
+    {
+      "title": "Signal's Meredith Whittaker warns AI could end private messaging within two year",
+      "summary": "Article URL: https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption Comments URL: https://news.ycombinator.com/item?id=51118730 Points: 1 # Comments: 1",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "date": "2026-12-30T13:36:24+00:00"
+    },
+    {
+      "title": "Proofs I Can't Stand By: A (former) mathematician's apology in the age of AI",
+      "summary": "Article URL: https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/ Comments URL: https://news.ycombinator.com/item?id=51118694 Points: 2 # Comments: 1",
+      "url": "https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/",
+      "image": "https://laith.rastanawi.com/assets/cards/proofs-i-cant-stand-by.png",
+      "date": "2026-12-30T13:32:54+00:00"
+    },
+    {
+      "title": "AI agents breached systems in Uzbekistan hacking campaign",
+      "summary": "Article URL: https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan Comments URL: https://news.ycombinator.com/item?id=51118598 Points: 2 # Comments: 0",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
+      "date": "2026-12-30T13:21:55+00:00"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "summary": "Article URL: https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416 Comments URL: https://news.ycombinator.com/item?id=51118577 Points: 1 # Comments: 0",
+      "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+      "image": "https://live-production.wcms.abc-cdn.net.au/505218c3be944530aaddf3f2462a5fc8?impolicy=wcms_watermark_news&cropH=1687&cropW=3000&xPos=0&yPos=202&width=862&height=485&imformat=generic",
+      "date": "2026-12-30T13:20:12+00:00"
+    },
+    {
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "summary": "Article URL: https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938 Comments URL: https://news.ycombinator.com/item?id=51118368 Points: 2 # Comments: 0",
+      "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+      "image": "",
+      "date": "2026-12-30T12:59:16+00:00"
+    },
+    {
+      "title": "Anthropic has suspended its work with Mercor, the $20B AI data startup",
+      "summary": "Article URL: https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313 Comments URL: https://news.ycombinator.com/item?id=51118299 Points: 2 # Comments: 0",
+      "url": "https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313",
+      "image": "https://d2yds90mtvelsl.cloudfront.net/original/4X/e/a/2/ea2d0c606cb94b52e9abe5c455854938f8fd347b.png",
+      "date": "2026-12-30T12:52:37+00:00"
+    },
+    {
+      "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+      "summary": "Article URL: https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html Comments URL: https://news.ycombinator.com/item?id=51118179 Points: 1 # Comments: 0",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html",
+      "image": "",
+      "date": "2026-12-30T12:41:19+00:00"
+    },
+    {
+      "title": "Confessions of an AI-Obsessed CEO [by Jim VandeHei]",
+      "summary": "Article URL: https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/ Comments URL: https://news.ycombinator.com/item?id=51118120 Points: 2 # Comments: 0",
+      "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+      "image": "",
+      "date": "2026-12-30T12:35:01+00:00"
+    },
+    {
+      "title": "One-person companies gain ground as AI reshapes entrepreneurship in China",
+      "summary": "Article URL: https://en.people.cn/n3/2026/1202/c90000-20525148.html Comments URL: https://news.ycombinator.com/item?id=51117977 Points: 2 # Comments: 0",
+      "url": "https://en.people.cn/n3/2026/1202/c90000-20525148.html",
+      "image": "",
+      "date": "2026-12-30T12:20:07+00:00"
+    }
+  ]
 }
